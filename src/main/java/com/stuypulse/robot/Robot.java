@@ -38,7 +38,7 @@ import org.wpilib.command3.sysid.SysIdRoutine.Direction;
 import org.wpilib.driverstation.Alliance;
 import org.wpilib.driverstation.MatchState;
 import org.wpilib.hardware.hal.RobotMode;
-import org.wpilib.math.geometry.Rotation2d;
+import org.wpilib.math.geometry.Pose2d;
 import org.wpilib.tunable.Tunables;
 import org.wpilib.util.Alert;
 
@@ -220,7 +220,10 @@ public class Robot extends LoggedOpModeRobot {
     }
 
     private void configureButtonBindings() {
-        driver.dpadUp().onTrue(DriveCommands.resetHeading(swerve, Rotation2d.ZERO));
+        driver.dpadUp()
+                .onTrue(
+                        DriveCommands.resetPose(
+                                swerve, Pose2d.ZERO)); // reset pose to start routines
         driver.faceDown().whileTrue(DriveCommands.PIDToPose(swerve, driverProcessor, "Pose"));
     }
 

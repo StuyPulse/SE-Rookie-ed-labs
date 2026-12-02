@@ -4,11 +4,15 @@
 /**************************************************************/
 package com.stuypulse.robot.constants;
 
+import org.wpilib.hardware.bus.CANPort;
+
 /**
  * This file contains the different hardware ports of hardware not belonging to a particular
  * subsystem.
  */
 public interface GlobalPorts {
+    CANPort SWERVE = CANPort.CAN_S1;
+
     public interface Gamepad {
         int DRIVER = 0;
         int OPERATOR = 1;

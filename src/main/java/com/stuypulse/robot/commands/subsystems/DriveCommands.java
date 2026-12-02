@@ -302,6 +302,8 @@ public interface DriveCommands {
                         () -> {
                             Pose2d self = swerve.getPose();
                             Pose2d target = processor.getNextPose();
+                            Logger.recordOutput(
+                                    "DriveProcessor/TargetPose", processor.getNextPose());
                             ChassisVelocities speeds =
                                     new ChassisVelocities(
                                             xController.calculate(self.getX(), target.getX()),
