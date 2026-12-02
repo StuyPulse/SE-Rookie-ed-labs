@@ -22,5 +22,5 @@ package com.stuypulse.robot.subsystems.intake;
     /*
     make an IntakeSettings interface, inside of it...
         make 2 variables: (double) MOI and (double) GEAR_RATIO
-        set both to 0.0
+        set both to 1.0
     */

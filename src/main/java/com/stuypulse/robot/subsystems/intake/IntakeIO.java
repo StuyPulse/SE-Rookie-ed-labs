@@ -18,7 +18,7 @@ package com.stuypulse.robot.subsystems.intake;
 
     /*
     make the IntakeOutputModes enum
-        add the RUN and STOP states
+        add the VOLTAGE and STOP states
     */
 
     /*

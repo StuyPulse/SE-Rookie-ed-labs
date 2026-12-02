@@ -50,6 +50,8 @@ package com.stuypulse.robot.subsystems.intake;
     // make the IntakeRun command. It should return the intakeSetState command with the passed in
     // state IntakeState.RUN
 
+    // make the intakeStop command, guess what that does
+
     // Override the periodic function
     // This function should update the inputs inside of the io object and log these inputs (use
     // Logger.processInputs())
@@ -57,7 +59,7 @@ package com.stuypulse.robot.subsystems.intake;
         // optional:
         // https://docs.advantagekit.org/javadoc/org/littletonrobotics/junction/Logger.html
     // this function should also use a switch block to go through the local state and should call
-    // the commands we have made
+    // the methods to run the intake we have made
 
     // Override the periodicAfterScheduler function
         // it should update the outputs as per the io object

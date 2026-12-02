@@ -19,9 +19,9 @@ package com.stuypulse.robot.subsystems.intake;
 
     /*
      make the constructor for this class
-         this class is meant to configure a passed in motor, helping us avoid repeating code. Therefore, you should make a LoggedTalonFX parameter called intakeMotor
+         this constructor is meant to configure a passed in motor, helping us avoid repeating code. Therefore, you should make a LoggedTalonFX parameter called intakeMotor
      inside the constructor, you must:
-         initialize the LoggedTalonFX motor field you made (use the keyword this!)
+         initialize the LoggedTalonFX motor field you made (use the keyword this)
          configure the motor with the TalonFXConfig object you made in IntakeConstants.java
          initialize the VoltageOut object
     */
@@ -36,7 +36,7 @@ package com.stuypulse.robot.subsystems.intake;
          it should use a switch case on the IntakeIOOutputs parameter's outputMode field
          account for the RUN and STOP cases
              for STOP call intakeMotor.stop()
-             for RUN set the output of the VoltageOut controller, then set this as the control for the motor
+             for VOLTAGE set the output of the VoltageOut controller, then set this as the control for the motor
                  **myVoltageOutController**.withOutput(outputs.voltage);
                  **myIntakeMotor**.setControl(intakeMotorController);
              notice that we use the field voltage from the IntakeIOOutputs parameter to set up the VoltageOutController
