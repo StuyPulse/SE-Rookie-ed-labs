@@ -66,6 +66,6 @@ public class DriverProcessor {
     }
 
     public void advance() {
-        driver.periodic();
+        driver.advance();
     }
 }

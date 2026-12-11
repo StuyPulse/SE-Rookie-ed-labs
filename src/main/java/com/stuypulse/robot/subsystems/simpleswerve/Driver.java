@@ -17,7 +17,7 @@ public class Driver {
      * Write this method such that every time it is called, the controllers have their values
      * updated to the next target pose.
      */
-    public void periodic() {
+    public void advance() {
         // write your code here! this will act like the main method
     }
 }
