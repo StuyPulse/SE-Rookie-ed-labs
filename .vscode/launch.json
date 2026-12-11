@@ -8,7 +8,7 @@
         "type": "java",
         "name": "Driver",
         "request": "launch",
-        "mainClass": "com.stuypulse.robot.subsystems.drive.Driver",
+        "mainClass": "com.stuypulse.robot.subsystems.simpleswerve.Driver",
         "projectName": "Labs27"
     },
     {

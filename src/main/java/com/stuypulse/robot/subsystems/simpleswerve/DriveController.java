@@ -1,30 +1,30 @@
-/************************ LAB - OOP #1 ************************/
+/********************** LAB - OOP SWERVE **********************/
 /* Copyright (c) 2026 StuyPulse Robotics. All rights reserved.*/
 /* This work is licensed under the terms of the MIT license.  */
 /**************************************************************/
-package com.stuypulse.robot.subsystems.drive;
+package com.stuypulse.robot.subsystems.simpleswerve;
 
-public class DriveController {
+public class DriveController { // Remember to make this use checkable!
     private double x;
     private double y;
 
     public DriveController() {
-        // fill out the initialization of the x and y variables
+        // fill this out
     }
 
     public double getX() {
-        return 0.0; // placeholder, replace this!
+        return 0.0; // placeholder, fill this out
     }
 
     public void setX(double newX) {
-        // fill this out!
+        // fill this out
     }
 
     public double getY() {
-        return 0.0; // placeholder, replace this!
+        return 0.0; // placeholder, fill this out
     }
 
     public void setY(double newY) {
-        // fill this out!
+        // fill this out
     }
 }

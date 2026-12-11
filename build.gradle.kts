@@ -126,7 +126,7 @@ spotless {
         
         // Update this license header to match the robot project
         licenseHeader("""
-/************************ LAB - OOP #1 ************************/
+/********************** LAB - OOP SWERVE **********************/
 /* Copyright (c) 2026 StuyPulse Robotics. All rights reserved.*/
 /* This work is licensed under the terms of the MIT license.  */
 /**************************************************************/
@@ -198,15 +198,4 @@ val patchBuildConstants = tasks.register<JavaExec>("patchBuildConstants") {
 
 tasks.compileJava {
     dependsOn(patchBuildConstants)
-}
-
-tasks.javadoc {
-    val opt = options as StandardJavadocDocletOptions
-    opt.addBooleanOption("linksource", true)
-    opt.addBooleanOption("private", true)
-    opt.addBooleanOption("-allow-script-in-comments", true)
-
-    opt.addStringOption("doctitle", "Zixi")
-
-    exclude("${gversion.classPackage.replace(".", "/")}/${gversion.className}.java")
 }
